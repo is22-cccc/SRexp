@@ -1,0 +1,4 @@
+# SR-exp uses only the Python standard library (tkinter + urllib).
+# On Linux you may need the system package for Tk, e.g.:
+#   sudo apt install python3-tk
+# No pip packages are required.
